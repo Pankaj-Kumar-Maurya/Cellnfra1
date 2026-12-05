@@ -73,6 +73,11 @@ namespace Cellnfra1.Controllers
             return View();
         }
 
+        public IActionResult UnderDevelopment()
+        {
+            return View();
+        }
+
         [HttpPost]
         public async Task<IActionResult> Contact(string inputName, string inputPhone, string inputEmail, string inputService, string inputMessage)
         {
